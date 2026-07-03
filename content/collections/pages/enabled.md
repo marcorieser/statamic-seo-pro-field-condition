@@ -1,8 +1,11 @@
 ---
-title: Home
 id: home
-template: home
 blueprint: pages
+title: Enabled
+template: home
+show_seo_pro: true
+updated_by: 44074917-c849-47fc-8fd1-e4a6e6a308ec
+updated_at: 1783092598
 ---
 ## Welcome to your brand new Statamic site!
 
